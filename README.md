@@ -13,6 +13,8 @@ Je recherche un stage de fin d'études à partir de fin janvier 2027.
 | [Kouamé Poulet](https://github.com/DanielYahiri/Kouame-poulet) | Application de gestion et d'analyse pour un éleveur de San Pedro, en service chez le client : rentabilité par lot, segmentation des clients, impayés | PostgreSQL, Supabase, React |
 | [CacaoScan](https://github.com/DanielYahiri/cacaoscan) | Classification des fèves de cacao par image : 8 architectures de deep learning comparées à XGBoost · [démo](https://cacoascan.streamlit.app) | Python, PyTorch, XGBoost, Streamlit |
 | [Occupation des sols à Yamoussoukro](https://github.com/DanielYahiri/occupation-sols-yamoussoukro) | Classification de 8 types d'occupation du sol à partir de données satellite, avec validation spatiale · [démo](https://occupation-sols-yakro.streamlit.app) | Python, scikit-learn, GeoPandas, Streamlit |
+| [Classe Étoile](https://github.com/DanielYahiri/plateforme-academique-ufhb) | Plateforme académique de la classe d'excellence de l'UFR Mathématiques (UFHB) : 213 ressources (examens, TD, supports) et suivi des promotions · [site](https://classe-etoile-plateforme-academique-ufhb.onrender.com) | FastAPI, Supabase, PostgreSQL, Chart.js |
+| [Perception des alcools](https://github.com/DanielYahiri/perception-alcools-afc) | Analyse factorielle des correspondances : quatre univers d'image se dégagent parmi 8 alcools · [rapport](https://danielyahiri.github.io/perception-alcools-afc/) | R, FactoMineR, Quarto |
 
 #### Outils
 
